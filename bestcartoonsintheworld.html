@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartoons Menu - Animated & Styled</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+    :root {
+      --primary: #ff7b00;
+      --secondary: #fff7e6;
+      --shadow: rgba(0,0,0,0.15);
+    }
+
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: 'Comic Neue', Arial, sans-serif; background: #f0f4fc; color: #222; }
+
+    header {
+      background: linear-gradient(90deg, #ff7b00, #ff9c42);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 2px #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--secondary);
+      border-radius: 16px;
+      box-shadow: 0 8px 20px var(--shadow);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 15px 25px var(--shadow);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .card h2 {
+      color: var(--primary);
+      margin: 15px 10px 10px 10px;
+      font-size: 20px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #444;
+      margin: 0 15px 15px 15px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #cc6300;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--primary);
+      color: white;
+      margin-top: 50px;
+      font-size: 16px;
+    }
+
+    @media(max-width: 500px) {
+      header { font-size: 26px; padding: 30px 10px; }
+      .card img { height: 150px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>Cartoons Menu 2025 — Fun & Educational</header>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://i.imgur.com/4d0gY5h.jpg" alt="Popular Cartoons">
+    <h2>Most Popular Cartoons</h2>
+    <p>Trending, fun, and educative cartoons loved globally this year.</p>
+    <a href="popular_videos.html" class="btn">Open</a>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/yzj3r8T.jpg" alt="Teen Cartoons">
+    <h2>Best Teen Cartoons</h2>
+    <p>Top cartoons for teenagers featuring adventure, wisdom, and character-building.</p>
+    <a href="best_teen_2025.html" class="btn">Open</a>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/8qkRZQo.jpg" alt="Kids Cartoons">
+    <h2>Best Kids Cartoons</h2>
+    <p>Fun, simple, and educational cartoons for young children.</p>
+    <a href="kids_cartoons.html" class="btn">Open</a>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/vTXkW2r.jpg" alt="Global Cartoons">
+    <h2>Worldwide Shows</h2>
+    <p>Cartoons enjoyed across the world by children and teens in 2025.</p>
+    <a href="global_cartoons.html" class="btn">Open</a>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/3rD5Hk2.jpg" alt="Cartoon Videos">
+    <h2>Cartoon Videos</h2>
+    <p>Watch educational cartoon highlights and trailers for your favorite shows.</p>
+    <a href="cartoons_popular_videos.html" class="btn">Open</a>
+  </div>
+
+  <div class="card">
+    <img src="https://i.imgur.com/1h0nFZx.jpg" alt="Homepage">
+    <h2>Back to Homepage</h2>
+    <p>Return to your main cartoon website homepage.</p>
+    <a href="index.html" class="btn">Go Back</a>
+  </div>
+
+</div>
+
+<footer>© 2025 Cartoons World — Fun & Educative for All Ages</footer>
+
+</body>
+</html>
